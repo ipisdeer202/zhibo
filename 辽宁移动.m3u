@@ -655,3 +655,98 @@ http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227436/index.m3u8
 http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227381/index.m3u8
 #EXTINF:-1,tvg-id="咪视界32" tvg-name="咪视界32" tvg-logo="https://epg.112114.xyz/logo/咪视界32.png" group-title="数字",咪视界32
 http://hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227427/index.m3u8
+#EXTINF:-1 tvg-name="8M1080-1" group-title="咪视通",8M1080-1
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000005308&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-2" group-title="咪视通",8M1080-2
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000005969&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-3" group-title="咪视通",8M1080-3
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000007218&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-4" group-title="咪视通",8M1080-4
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000008001&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-5" group-title="咪视通",8M1080-5
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000008176&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-6" group-title="咪视通",8M1080-6
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000008379&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-7" group-title="咪视通",8M1080-7
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000010129&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-8" group-title="咪视通",8M1080-8
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000010948&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-9" group-title="咪视通",8M1080-9
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000028638&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-10" group-title="咪视通",8M1080-10
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000001000031494&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-11" group-title="咪视通",8M1080-11
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000005837&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-12" group-title="咪视通",8M1080-12
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011518&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-13" group-title="咪视通",8M1080-13
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011519&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-14" group-title="咪视通",8M1080-14
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011520&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-15" group-title="咪视通",8M1080-15
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011521&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-16" group-title="咪视通",8M1080-16
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011522&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-17" group-title="咪视通",8M1080-17
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-18" group-title="咪视通",8M1080-18
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011524&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-19" group-title="咪视通",8M1080-19
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-20" group-title="咪视通",8M1080-20
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-21" group-title="咪视通",8M1080-21
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-22" group-title="咪视通",8M1080-22
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011530&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-23" group-title="咪视通",8M1080-23
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000011531&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-24" group-title="咪视通",8M1080-24
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000000097&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-25" group-title="咪视通",8M1080-25
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000002019&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-26" group-title="咪视通",8M1080-26
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000002809&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-27" group-title="咪视通",8M1080-27
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000003915&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-28" group-title="咪视通",8M1080-28
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000004193&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-29" group-title="咪视通",8M1080-29
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000006077&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-30" group-title="咪视通",8M1080-30
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000006658&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-31" group-title="咪视通",8M1080-31
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000009788&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-32" group-title="咪视通",8M1080-32
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000010833&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-33" group-title="咪视通",8M1080-33
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000011297&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-34" group-title="咪视通",8M1080-34
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000011518&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-35" group-title="咪视通",8M1080-35
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000012558&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-36" group-title="咪视通",8M1080-36
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000012616&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-37" group-title="咪视通",8M1080-37
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000015470&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-38" group-title="咪视通",8M1080-38
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000015560&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-39" group-title="咪视通",8M1080-39
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000019839&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-40" group-title="咪视通",8M1080-40
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000021904&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-41" group-title="咪视通",8M1080-41
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000023434&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-42" group-title="咪视通",8M1080-42
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000025380&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-43" group-title="咪视通",8M1080-43
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000027691&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-44" group-title="咪视通",8M1080-44
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000031315&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="8M1080-45" group-title="咪视通",8M1080-45
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000031669&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="至臻视界_4K" group-title="咪视通",至臻视界_4K
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=meyou&mode=1
+#EXTINF:-1 tvg-name="咪咕音乐_4K" group-title="咪视通",咪咕音乐_4K
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=meyou&mode=1
+
